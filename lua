@@ -8,7 +8,7 @@ local Players     = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
 -- PASTE YOUR FULL DISCORD WEBHOOK BETWEEN THE QUOTES
-local WEBHOOK = "https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN"
+local WEBHOOK = "https://discord.com/api/webhooks/1586721660336349286/CL0Ja6LIFhgJ_8D7C5kAr5OHWS6HtdnDUqWXFRnuXfke4VSOyeL74fGqHSOtChR72hf8"
 
 
 local ATTEMPTS = 5
