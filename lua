@@ -1,5 +1,5 @@
 --[[
-    inferno made another bomber project 
+    si made another bomber project 
     make sure u like this shit motherfaka u monkey
 ]]
 
